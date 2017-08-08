@@ -1,4 +1,4 @@
-Starting with Ideolog 0.2.6, users can specify custom formats for log files.
+Starting with Ideolog 0.3.0, users can specify custom formats for log files.
 This is done in Log Highlighting settings, available in Settings dialog under "Editor".
 
 Ideolog comes with three example formats for Rider backend logs (aka "Pipe-separated"), IDEA logs and TeamCity build logs.
