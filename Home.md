@@ -1,3 +1,5 @@
 Welcome to the Ideolog wiki!
 
-As of now, the only useful page here is [Custom Log Formats](https://github.com/JetBrains/ideolog/wiki/Custom-Log-Formats). In future, this wiki will be used for other documentation items.
+See [Custom Log Formats](https://github.com/JetBrains/ideolog/wiki/Custom-Log-Formats) to learn how to tell Ideolog how to parse your log file.
+
+See [Highlighting Patterns](https://github.com/JetBrains/ideolog/wiki/Highlighting-Patterns) to learn how to tell Ideolog how to highlight your log file after it is parsed.
