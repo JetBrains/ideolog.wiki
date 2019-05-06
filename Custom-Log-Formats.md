@@ -14,7 +14,7 @@ The **"Message start pattern"** should match lines on which a message starts. It
 
 The **"Time format"** specifies how to parse time for time highlighting.
 
-The **"Apply message pattern to all message lines"** was introduced in Ideolog 0.9.0. When it is unchecked, the message pattern is applied only to the first line of the message, and all subsequent lines are automatically considered to be a part of message itself. Otherwise, the message pattern is applied to the whole multi-line message. Leave this unchecked for significantly better performance on logs with lots of multi-line messages.
+The **"Apply message pattern to all message lines"** checkbox was introduced in Ideolog 0.9.0. When it is unchecked, the message pattern is applied only to the first line of the message, and all subsequent lines are automatically considered to be a part of message itself. Otherwise, the message pattern is applied to the whole multi-line message. Leave this unchecked for significantly better performance on logs with lots of multi-line messages.
 
 In addition, you must specify **capture group indices** for time, severity and category. Capture groups are numbered starting with 1. If you don't have a capture group for an item, specify 0.
 
