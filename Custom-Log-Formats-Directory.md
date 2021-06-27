@@ -11,4 +11,4 @@
 
 ## Custom Log Formats
 ### PHP
-[Laravel](https://github.com/JetBrains/ideolog/blob/master/highlightersDirectory/Laravel.xml) ([@whytrall](https://github.com/whytrall))
+[Laravel](https://github.com/JetBrains/ideolog/blob/master/formatsDirectory/Laravel.xml) ([@whytrall](https://github.com/whytrall))
